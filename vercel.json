@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/api/audit", "destination": "/api/audit" },
+    { "source": "/(.*)", "destination": "/" }
+  ],
+  "functions": {
+    "api/audit.js": {
+      "maxDuration": 60
+    }
+  }
+}
